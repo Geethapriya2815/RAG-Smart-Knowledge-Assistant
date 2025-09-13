@@ -22,3 +22,6 @@ venv/
 # Secrets
 *.env
 secret_key.py
+__pycache__/
+*.pyc
+secret_key.py
