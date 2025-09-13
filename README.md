@@ -62,7 +62,7 @@ pip install -r requirements.txt
 4. **Set SerpAPI key**: In `main.py`:
 
 ```python
-serpapi_api_key = "YOUR_SERPAPI_KEY_HERE"  # Replace with your own SerpAPI key
+serpapi_api_key = "YOUR_SERPAPI_KEY_HERE" 
 ```
 
 > ⚠️ Do **not** share your real API key publicly.
