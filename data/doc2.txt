@@ -1,0 +1,7 @@
+Retrieval-Augmented Generation (RAG) is an AI approach that combines a retriever and a language model. The retriever searches a knowledge base or document store to find relevant information. The language model then generates answers using both the query and the retrieved documents.
+
+RAG allows language models to answer questions with **up-to-date or domain-specific information** instead of relying solely on pre-trained knowledge. It improves accuracy and relevance for tasks like customer support, chatbots, and research assistants.
+
+FAISS is a library for **efficient similarity search** and clustering of dense vectors. In RAG, FAISS is used as a vector store to quickly find documents semantically similar to a user query. Embeddings of documents are stored in FAISS, allowing the retriever to fetch the most relevant passages.
+
+RAG-powered assistants can answer questions from **local documents** or **external sources**, ensuring reliable and context-aware responses.

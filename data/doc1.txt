@@ -1,0 +1,7 @@
+Artificial Intelligence (AI) is the branch of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence. AI includes reasoning, learning, perception, and natural language understanding.
+
+Machine Learning (ML) is a subset of AI where machines improve their performance on tasks through experience. ML algorithms analyze data to make predictions, recognize patterns, and make decisions without being explicitly programmed.
+
+Deep Learning (DL) is a type of ML that uses artificial neural networks to model complex patterns in data. DL is widely used in image recognition, natural language processing, and speech recognition.
+
+AI is applied in multiple fields, including healthcare, finance, education, robotics, and autonomous vehicles. It is used to automate tasks, provide insights from data, and improve decision-making.
